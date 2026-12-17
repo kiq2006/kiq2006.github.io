@@ -53,3 +53,24 @@ nav a,footer a{display:inline-flex;align-items:center;min-height:44px}summary{mi
 @media(max-width:650px){.hero h1{font-size:clamp(37px,10.2vw,48px);letter-spacing:-1.6px}.about{grid-template-columns:1fr;gap:20px;padding:48px 0 0}.about h2{font-size:29px}.about-heading{display:flex;gap:16px}.identity-mark{width:48px;height:48px;flex-basis:48px;font-size:21px}.project h3{font-size:28px}.project{gap:26px}.case-outcome{padding:16px}.toolkit-grid{grid-template-columns:1fr;gap:8px}.project-stat strong{font-size:34px}.workflow{padding:14px}.workflow-sources{gap:8px}.workflow-sources>div{font-size:14px;padding:10px 5px}.brand span{display:inline}.eyebrow{font-size:11px;letter-spacing:1px}header nav{gap:10px;flex-wrap:wrap}.about-facts{font-size:14px}}
 @media(max-width:370px){header .brand span{font-size:12px}.brand{gap:8px}.about-heading{display:block}.hero h1{font-size:36px}.contact h2{font-size:33px}}
 @media(prefers-reduced-motion:reduce){.theme-thumb{transition:none}}
+
+.hero{grid-template-columns:48% 52%;gap:0;position:relative;isolation:isolate;padding-block:56px}
+.hero:before{content:"";position:absolute;inset:0 -5%;z-index:-1;background:radial-gradient(ellipse 37% 61% at 72% 51%,#299d984d,transparent)}
+.portrait{display:block;width:112%;justify-self:center;pointer-events:none;margin-block:-6%}
+.portrait img{display:block;width:100%;height:auto;filter:drop-shadow(0 14px 14px #071e222b)}
+.hero + .system{margin-bottom:48px}
+.system .orb{max-width:480px;margin-inline:auto}
+@media(max-width:800px){
+.hero{display:block;padding-block:38px;background:none}
+.hero:before{display:none}
+.portrait{width:100%;max-width:440px;margin:-28px auto -26px;background:radial-gradient(ellipse closest-side,#299d9840,transparent)}
+.hero + .system{margin-bottom:32px}
+}
+@media(min-width:801px){.intro{display:contents}.intro> :not(.portrait){grid-column:1}.portrait{grid-column:2;grid-row:1/7}}
+@media(max-width:900px){.hero:before{inset:0 -20px}}
+.hero:before{background:radial-gradient(ellipse 29% 49% at 70% 50%,#299d984d,transparent)} @media(min-width:1100px){.hero h1{font-size:min(4vw,58px);margin-right:-24px}}
+.portrait{position:relative;width:min(100%,440px);margin:0;isolation:isolate}
+.portrait:after{content:"";position:absolute;inset:96% 0 -2%;background:radial-gradient(ellipse 12% 14% at 54% 60%,#040e18ad,transparent),radial-gradient(ellipse 33% 36% at 46% 35%,#040e1899,transparent),radial-gradient(ellipse 39% 48%,#07131755,transparent);z-index:-1}
+@media(max-width:800px){.portrait{width:220px;margin:-6px auto 24px}}
+
+
