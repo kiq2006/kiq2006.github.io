@@ -74,3 +74,10 @@ nav a,footer a{display:inline-flex;align-items:center;min-height:44px}summary{mi
 @media(max-width:800px){.portrait{width:220px;margin:-6px auto 24px}}
 
 
+/* Keep the same portrait asset and geometry across themes. */
+:root[data-theme="light"]{--bg:#faf8f4}
+[data-theme="light"] body{background:var(--bg)}
+[data-theme="light"] .hero::before{display:none}
+[data-theme="light"] .portrait{background:none}
+[data-theme="light"] .portrait img{filter:contrast(1.025) drop-shadow(0 6px 9px #36281914)}
+[data-theme="light"] .portrait::after{opacity:.58}
