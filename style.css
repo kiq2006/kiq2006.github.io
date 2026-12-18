@@ -79,5 +79,14 @@ nav a,footer a{display:inline-flex;align-items:center;min-height:44px}summary{mi
 [data-theme="light"] body{background:var(--bg)}
 [data-theme="light"] .hero::before{display:none}
 [data-theme="light"] .portrait{background:none}
-[data-theme="light"] .portrait img{filter:contrast(1.025) drop-shadow(0 6px 9px #36281914)}
-[data-theme="light"] .portrait::after{opacity:.58}
+[data-theme="light"] .portrait img{filter:contrast(1.035) saturate(1.045) drop-shadow(5px 9px 10px #42281024)}
+[data-theme="light"] .portrait::after{opacity:.86;filter:blur(1px)}
+/* Light portrait backdrop */
+[data-theme="light"] .portrait::before{
+ content:"";position:absolute;z-index:-2;inset:-3% -5% 0 -5%;
+ border-radius:50% 50% 0 0 / 36% 36% 0 0;
+ border:1px solid #568e897d;padding:8px;
+ background:linear-gradient(145deg,#f5e8d5,#e3d7c7 55%,#c6bfb4) content-box;
+ mask-image:linear-gradient(black 76%,transparent 99%);
+}
+@media(max-width:800px){[data-theme="light"] .portrait::before{padding:5px}}
